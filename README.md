@@ -31,3 +31,7 @@ The dashboard provides a visual overview of Amazon product data and helps users 
 Author
 
 Data Analysis Student
+
+## Dashboard Preview
+
+![Amazon Sales Dashboard](Amazon-Dashboard.png)
